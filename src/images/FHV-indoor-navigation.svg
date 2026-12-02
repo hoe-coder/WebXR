@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title">
+  <title id="title">FHV indoor navigation logo</title>
+  <rect id="background" width="1254" height="1254" fill="#0B162D"/>
+  <g id="walls" fill="#FCFCFC">
+    <path d="M225 172H605V236H289V522H225Z"/>
+    <path d="M964 470H1028V808H674V744H964Z"/>
+  </g>
+  <g id="route" fill="#49EDB5">
+    <path d="M349 664H574C611 664 640 635 640 598V405C640 363 674 330 716 330H932" fill="none" stroke="#49EDB5" stroke-width="57"/>
+    <circle cx="349" cy="664" r="65"/>
+    <path d="M903 251C903 247 907 245 910 247L1011 325Q1015 329 1011 333L910 411C907 413 903 411 903 407Z"/>
+  </g>
+  <g id="fhv-lettering" fill="#FCFCFC" aria-label="FHV">
+    <path d="M315 881H477V929H373V964H468V1012H373V1093H315Z"/>
+    <path d="M514 881H573V961H654V881H712V1093H654V1009H573V1093H514Z"/>
+    <path d="M732 881H792L844 1022L896 881H956L875 1093H813Z"/>
+  </g>
+</svg>
